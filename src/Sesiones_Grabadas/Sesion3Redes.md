@@ -43,3 +43,7 @@ Cada trabajador recibe el socket de un cliente y se encarga de su conversación.
 Así, una espera del cliente A no obliga al hilo del cliente B a esperar también.
 
 Esto permite concurrencia, pero no significa que todos los hilos estén ejecutándose físicamente al misma tiempo en cada instante.
+
+# Ejercicio para casa
+
+Realiza un servidor que pueda tener de manera simultanea un total de 50 conexiones.
