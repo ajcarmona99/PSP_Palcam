@@ -27,3 +27,13 @@ El identificador no autentica al servidor ni evita repetir una operación.
 
 * splot() -> Nos devuelve en un vector con varias posiciones un string dividido por las partes que nosotros
 queramos.
+
+# Ejercicio para casa
+
+Quiero que se añadan tres respuesta de laboratorio
+
+r1 IDMAL 
+
+r1 DATOMAL 
+
+r1 ERRORMAL
